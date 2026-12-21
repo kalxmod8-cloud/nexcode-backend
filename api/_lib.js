@@ -13,6 +13,12 @@ async function gemini(key,messages){
  if(!r.ok)throw new Error('gemini '+r.status);
  const d=await r.json();return d.candidates[0].content.parts.map(p=>p.text).join('');
 }
+
+async function openrouter(key,messages){
+ const r=await fetch('https://openrouter.ai/api/v1/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({model:process.env.OPENROUTER_MODEL||'meta-llama/llama-3.3-70b-instruct:free',messages})});
+ if(!r.ok)throw new Error('openrouter '+r.status);
+ const d=await r.json();return d.choices[0].message.content;
+}
 async function askAI(messages){
  if(!KEYS.length)throw new Error('No AI_KEYS');
  let last;
@@ -21,6 +27,7 @@ async function askAI(messages){
   try{
    if(key.startsWith('gsk_'))return await groq(key,messages);
    if(key.startsWith('AIza'))return await gemini(key,messages);
+   if(key.startsWith('sk-or-'))return await openrouter(key,messages);
   }catch(e){last=e;}
  }
  throw last||new Error('All keys failed');
