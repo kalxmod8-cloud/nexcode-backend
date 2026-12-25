@@ -2754,7 +2754,7 @@ function applyDarija(root){
  if(!darija)return;
  const w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT);
  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
- const W=[["يمكنك", "تقدر"], ["يجب عليك", "خاصك"], ["يجب", "خاص"], ["هذا", "هاد"], ["هذه", "هادي"], ["ذلك", "داك"], ["الذي", "اللي"], ["التي", "اللي"], ["عندما", "ملي"], ["إذا", "إلا"], ["أيضا", "حتى"], ["أيضاً", "حتى"], ["الآن", "دابا"], ["جدا", "بزاف"], ["جداً", "بزاف"], ["كثيرا", "بزاف"], ["قليلا", "شوية"], ["لاحظ", "شوف"], ["تذكر", "تفكر"], ["حاول", "جرّب"], ["استخدم", "استعمل"], ["يستخدم", "كيستعمل"], ["تستخدم", "كتستعمل"], ["سوف", "غادي"], ["ليس", "ماشي"], ["ليست", "ماشي"], ["لا يوجد", "ما كاينش"], ["يوجد", "كاين"], ["هناك", "كاين"], ["ثم", "من بعد"], ["بعد ذلك", "من بعد"], ["قبل أن", "قبل ما"], ["من أجل", "باش"], ["لكي", "باش"], ["لأن", "حيث"], ["جميع", "كاع"], ["بعض", "شي"], ["شيء", "حاجة"], ["أشياء", "حوايج"], ["كيفية", "كيفاش"], ["كيف", "كيفاش"], ["ماذا", "شنو"], ["ما هو", "شنو هو"], ["ما هي", "شنو هي"], ["لماذا", "علاش"], ["متى", "إمتى"], ["أين", "فين"], ["هل", "واش"], ["نعم", "آه"], ["خطأ", "غلط"], ["أخطاء", "أغلاط"], ["دالة", "function"], ["حلقة", "loop"], ["مصفوفة", "array"], ["يطبع", "كيطبع"], ["يعرض", "كيبين"], ["يظهر", "كيبان"], ["يعمل", "كيخدم"], ["تعمل", "كتخدم"], ["إنشاء", "تصاوب"], ["ينشئ", "كيصاوب"], ["يكتب", "كيكتب"], ["يحفظ", "كيحفظ"], ["يبدأ", "كيبدا"], ["ينتهي", "كيسالي"], ["يتكرر", "كيعاود"], ["في كل مرة", "كل مرة"], ["مرة واحدة", "مرة وحدة"], ["داخل", "لداخل"], ["خارج", "لبرا"], ["بدون", "بلا"], ["بواسطة", "بـ"], ["عن طريق", "بـ"], ["لديك", "عندك"], ["يريد", "بغا"], ["تريد", "بغيتي"], ["أريد", "بغيت"], ["يحتاج", "كيحتاج"], ["تحتاج", "كتحتاج"], ["يسمح", "كيخلي"], ["يساعد", "كيعاون"], ["يجعل", "كيخلي"], ["يصبح", "كيولي"], ["يبقى", "كيبقى"], ["يعود", "كيرجع"], ["يأخذ", "كياخد"], ["يعطي", "كيعطي"], ["يرسل", "كيصيفط"], ["اختر", "ختار"], ["اضغط", "كليكي"], ["انقر", "كليكي"], ["إجابة", "جواب"], ["سهل", "ساهل"], ["صعب", "صعيب"], ["التالي", "اللي جاي"], ["السابق", "اللي قبل"], ["جزء", "طرف"], ["تعني", "كتعني"], ["يسمى", "كيتسمى"], ["صورة", "تصويرة"], ["صور", "تصاور"], ["هاتف", "تيليفون"], ["ابحث", "قلّب"], ["يبحث", "كيقلب"], ["يجد", "كيلقا"], ["أضف", "زيد"], ["يضيف", "كيزيد"], ["احذف", "حيد"], ["يحذف", "كيحيد"], ["غيّر", "بدّل"], ["يغير", "كيبدل"], ["يتحرك", "كيتحرك"], ["أعلى", "الفوق"], ["أسفل", "التحت"], ["أمام", "القدام"], ["خلف", "اللور"], ["دائما", "ديما"], ["أحيانا", "شي مرات"], ["فقط", "غير"], ["تقريبا", "تقريبا"], ["ربما", "يمكن"], ["من الممكن", "يمكن"], ["انتبه", "رد البال"], ["احذر", "رد البال"], ["تجنب", "تفادى"], ["لا يجب", "ما خاصش"], ["لا تنس", "ما تنساش"], ["يتعلم", "كيتعلم"], ["يفهم", "كيفهم"], ["يعرف", "كيعرف"], ["تعرف", "كتعرف"], ["يفكر", "كيفكر"], ["مستخدم", "مستعمل"], ["أخيرا", "في الأخير"], ["نقاط", "نقط"], ["نقطة", "نقطة"], ["فوز", "الربح"], ["خسارة", "الخسارة"], ["أعداد", "أرقام"], ["تخزين", "التخزين"], ["تكرار", "التكرار"], ["أثناء", "في وقت"], ["حول", "على"], ["يمنع", "كيمنع"], ["يستقبل", "كيستقبل"], ["يتحقق", "كيتحقق"], ["أمثلة", "أمثلة"], ["خطوات", "خطوات"], ["أنواع", "أنواع"], ["يوم", "نهار"], ["ألعاب", "ألعاب"], ["ملفات", "ملفات"], ["بحث", "البحث"], ["وجد", "لقا"], ["إضافة", "الزيادة"], ["حذف", "الحذف"], ["تغيير", "التبديل"], ["حركة", "حركة"], ["قريب", "قريب"], ["بعيد", "بعيد"], ["غالبا", "غالبا"], ["عادة", "عادة"], ["تماما", "بالضبط"], ["بالتأكيد", "أكيد"], ["طبعا", "طبعا"], ["تأكد", "تأكد"], ["راجع", "راجع"], ["مراجعة", "المراجعة"], ["معرفة", "المعرفة"], ["يمكننا", "نقدرو"], ["ينبغي", "خاص"], ["تلك", "ديك"], ["الذين", "اللي"], ["مثلا", "مثلا"], ["استعمال", "استعمال"], ["لن", "ما غاديش"], ["هنا", "هنا"], ["بسبب", "بسباب"], ["أو", "ولا"], ["كل", "كل"], ["طريقة", "طريقة"], ["صحيح", "صحيح"], ["قيمة", "قيمة"], ["متغير", "متغير"], ["شرط", "شرط"], ["نص", "نص"], ["رقم", "رقم"], ["عدد", "عدد"], ["نتيجة", "نتيجة"], ["تعرض", "كتبين"], ["تظهر", "كتبان"], ["تشغيل", "تشغيل"], ["كتابة", "الكتابة"], ["قراءة", "القراية"], ["يقرأ", "كيقرا"], ["حفظ", "الحفظ"], ["بداية", "البداية"], ["نهاية", "النهاية"], ["بين", "بين"], ["مع", "مع"], ["عبر", "من"], ["نحتاج", "كنحتاجو"], ["تساعد", "كتعاون"], ["زر", "زر"], ["صفحة", "صفحة"], ["قائمة", "قائمة"], ["درس", "درس"], ["دروس", "دروس"], ["تمرين", "تمرين"], ["تمارين", "تمارين"], ["سؤال", "سؤال"], ["أسئلة", "أسئلة"], ["جواب", "جواب"], ["شرح", "شرح"], ["مثال", "مثال"], ["ملاحظة", "ملاحظة"], ["مهم", "مهم"], ["بسيط", "بسيط"], ["سريع", "سريع"], ["بطيء", "بطيء"], ["كبير", "كبير"], ["صغير", "صغير"], ["جديد", "جديد"], ["قديم", "قديم"], ["أول", "أول"], ["آخر", "آخر"], ["نفس", "نفس"], ["مختلف", "مختلف"], ["حقيقي", "حقيقي"], ["كامل", "كامل"], ["خطوة", "خطوة"], ["مرحلة", "مرحلة"], ["هدف", "هدف"], ["فكرة", "فكرة"], ["معنى", "معنى"], ["تسمى", "كتسمى"], ["اسم", "اسم"], ["نوع", "نوع"], ["شكل", "شكل"], ["لون", "لون"], ["حجم", "حجم"], ["وقت", "وقت"], ["لعبة", "لعبة"], ["لاعب", "لاعب"], ["حساب", "حساب"], ["مجتمع", "مجتمع"], ["منشور", "منشور"], ["منشورات", "منشورات"], ["مشروع", "مشروع"], ["مشاريع", "مشاريع"], ["برمجة", "برمجة"], ["برنامج", "برنامج"], ["كود", "كود"], ["ملف", "ملف"], ["فيديو", "فيديو"], ["صوت", "صوت"], ["نافذة", "نافذة"], ["شاشة", "شاشة"], ["حاسوب", "حاسوب"], ["موقع", "موقع"], ["أبدا", "عمرو"], ["للأسف", "للأسف"], ["تحقق", "تحقق"], ["تعلم", "تعلّم"], ["تعلّم", "تعلّم"], ["فهمت", "فهمتي"], ["عرف", "عرف"], ["فكر", "فكر"]];nodes.forEach(n=>{if(n.parentElement&&n.parentElement.closest('code,pre,#nx-posts,#nx-bar,#nx-auth'))return;let t=n.nodeValue;const tr=t.trim();if(D[tr]){n.nodeValue=t.replace(tr,D[tr]);return;}if(/[\u0600-\u06FF]/.test(t)){let nt=t;for(const [a,b] of W){if(a!==b)nt=nt.split(a).join(b);}if(nt!==t)n.nodeValue=nt;}});
+ const W=[["يمكنك", "تقدر"], ["يجب عليك", "خاصك"], ["يجب", "خاص"], ["هذا", "هاد"], ["هذه", "هادي"], ["ذلك", "داك"], ["الذي", "اللي"], ["التي", "اللي"], ["عندما", "ملي"], ["إذا", "إلا"], ["أيضا", "حتى"], ["أيضاً", "حتى"], ["الآن", "دابا"], ["جدا", "بزاف"], ["جداً", "بزاف"], ["كثيرا", "بزاف"], ["قليلا", "شوية"], ["لاحظ", "شوف"], ["تذكر", "تفكر"], ["حاول", "جرّب"], ["استخدم", "استعمل"], ["يستخدم", "كيستعمل"], ["تستخدم", "كتستعمل"], ["سوف", "غادي"], ["ليس", "ماشي"], ["ليست", "ماشي"], ["لا يوجد", "ما كاينش"], ["يوجد", "كاين"], ["هناك", "كاين"], ["ثم", "من بعد"], ["بعد ذلك", "من بعد"], ["قبل أن", "قبل ما"], ["من أجل", "باش"], ["لكي", "باش"], ["لأن", "حيث"], ["جميع", "كاع"], ["بعض", "شي"], ["شيء", "حاجة"], ["أشياء", "حوايج"], ["كيفية", "كيفاش"], ["كيف", "كيفاش"], ["ماذا", "شنو"], ["ما هو", "شنو هو"], ["ما هي", "شنو هي"], ["لماذا", "علاش"], ["متى", "إمتى"], ["أين", "فين"], ["هل", "واش"], ["نعم", "آه"], ["خطأ", "غلط"], ["أخطاء", "أغلاط"], ["دالة", "function"], ["حلقة", "loop"], ["مصفوفة", "array"], ["يطبع", "كيطبع"], ["يعرض", "كيبين"], ["يظهر", "كيبان"], ["يعمل", "كيخدم"], ["تعمل", "كتخدم"], ["إنشاء", "تصاوب"], ["ينشئ", "كيصاوب"], ["يكتب", "كيكتب"], ["يحفظ", "كيحفظ"], ["يبدأ", "كيبدا"], ["ينتهي", "كيسالي"], ["يتكرر", "كيعاود"], ["في كل مرة", "كل مرة"], ["مرة واحدة", "مرة وحدة"], ["داخل", "لداخل"], ["خارج", "لبرا"], ["بدون", "بلا"], ["بواسطة", "بـ"], ["عن طريق", "بـ"], ["لديك", "عندك"], ["يريد", "بغا"], ["تريد", "بغيتي"], ["أريد", "بغيت"], ["يحتاج", "كيحتاج"], ["تحتاج", "كتحتاج"], ["يسمح", "كيخلي"], ["يساعد", "كيعاون"], ["يجعل", "كيخلي"], ["يصبح", "كيولي"], ["يبقى", "كيبقى"], ["يعود", "كيرجع"], ["يأخذ", "كياخد"], ["يعطي", "كيعطي"], ["يرسل", "كيصيفط"], ["اختر", "ختار"], ["اضغط", "كليكي"], ["انقر", "كليكي"], ["إجابة", "جواب"], ["سهل", "ساهل"], ["صعب", "صعيب"], ["التالي", "اللي جاي"], ["السابق", "اللي قبل"], ["جزء", "طرف"], ["تعني", "كتعني"], ["يسمى", "كيتسمى"], ["صورة", "تصويرة"], ["صور", "تصاور"], ["هاتف", "تيليفون"], ["ابحث", "قلّب"], ["يبحث", "كيقلب"], ["يجد", "كيلقا"], ["أضف", "زيد"], ["يضيف", "كيزيد"], ["احذف", "حيد"], ["يحذف", "كيحيد"], ["غيّر", "بدّل"], ["يغير", "كيبدل"], ["يتحرك", "كيتحرك"], ["أعلى", "الفوق"], ["أسفل", "التحت"], ["أمام", "القدام"], ["خلف", "اللور"], ["دائما", "ديما"], ["أحيانا", "شي مرات"], ["فقط", "غير"], ["تقريبا", "تقريبا"], ["ربما", "يمكن"], ["من الممكن", "يمكن"], ["انتبه", "رد البال"], ["احذر", "رد البال"], ["تجنب", "تفادى"], ["لا يجب", "ما خاصش"], ["لا تنس", "ما تنساش"], ["يتعلم", "كيتعلم"], ["يفهم", "كيفهم"], ["يعرف", "كيعرف"], ["تعرف", "كتعرف"], ["يفكر", "كيفكر"], ["مستخدم", "مستعمل"], ["أخيرا", "في الأخير"], ["نقاط", "نقط"], ["نقطة", "نقطة"], ["فوز", "الربح"], ["خسارة", "الخسارة"], ["أعداد", "أرقام"], ["تخزين", "التخزين"], ["تكرار", "التكرار"], ["أثناء", "في وقت"], ["حول", "على"], ["يمنع", "كيمنع"], ["يستقبل", "كيستقبل"], ["يتحقق", "كيتحقق"], ["أمثلة", "أمثلة"], ["خطوات", "خطوات"], ["أنواع", "أنواع"], ["يوم", "نهار"], ["ألعاب", "ألعاب"], ["ملفات", "ملفات"], ["بحث", "البحث"], ["وجد", "لقا"], ["إضافة", "الزيادة"], ["حذف", "الحذف"], ["تغيير", "التبديل"], ["حركة", "حركة"], ["قريب", "قريب"], ["بعيد", "بعيد"], ["غالبا", "غالبا"], ["عادة", "عادة"], ["تماما", "بالضبط"], ["بالتأكيد", "أكيد"], ["طبعا", "طبعا"], ["تأكد", "تأكد"], ["راجع", "راجع"], ["مراجعة", "المراجعة"], ["معرفة", "المعرفة"], ["يمكننا", "نقدرو"], ["ينبغي", "خاص"], ["تلك", "ديك"], ["الذين", "اللي"], ["مثلا", "مثلا"], ["استعمال", "استعمال"], ["لن", "ما غاديش"], ["هنا", "هنا"], ["بسبب", "بسباب"], ["أو", "ولا"], ["كل", "كل"], ["طريقة", "طريقة"], ["صحيح", "صحيح"], ["قيمة", "قيمة"], ["متغير", "متغير"], ["شرط", "شرط"], ["نص", "نص"], ["رقم", "رقم"], ["عدد", "عدد"], ["نتيجة", "نتيجة"], ["تعرض", "كتبين"], ["تظهر", "كتبان"], ["تشغيل", "تشغيل"], ["كتابة", "الكتابة"], ["قراءة", "القراية"], ["يقرأ", "كيقرا"], ["حفظ", "الحفظ"], ["بداية", "البداية"], ["نهاية", "النهاية"], ["بين", "بين"], ["مع", "مع"], ["عبر", "من"], ["نحتاج", "كنحتاجو"], ["تساعد", "كتعاون"], ["زر", "زر"], ["صفحة", "صفحة"], ["قائمة", "قائمة"], ["درس", "درس"], ["دروس", "دروس"], ["تمرين", "تمرين"], ["تمارين", "تمارين"], ["سؤال", "سؤال"], ["أسئلة", "أسئلة"], ["جواب", "جواب"], ["شرح", "شرح"], ["مثال", "مثال"], ["ملاحظة", "ملاحظة"], ["مهم", "مهم"], ["بسيط", "بسيط"], ["سريع", "سريع"], ["بطيء", "بطيء"], ["كبير", "كبير"], ["صغير", "صغير"], ["جديد", "جديد"], ["قديم", "قديم"], ["أول", "أول"], ["آخر", "آخر"], ["نفس", "نفس"], ["مختلف", "مختلف"], ["حقيقي", "حقيقي"], ["كامل", "كامل"], ["خطوة", "خطوة"], ["مرحلة", "مرحلة"], ["هدف", "هدف"], ["فكرة", "فكرة"], ["معنى", "معنى"], ["تسمى", "كتسمى"], ["اسم", "اسم"], ["نوع", "نوع"], ["شكل", "شكل"], ["لون", "لون"], ["حجم", "حجم"], ["وقت", "وقت"], ["لعبة", "لعبة"], ["لاعب", "لاعب"], ["حساب", "حساب"], ["مجتمع", "مجتمع"], ["منشور", "منشور"], ["منشورات", "منشورات"], ["مشروع", "مشروع"], ["مشاريع", "مشاريع"], ["برمجة", "برمجة"], ["برنامج", "برنامج"], ["كود", "كود"], ["ملف", "ملف"], ["فيديو", "فيديو"], ["صوت", "صوت"], ["نافذة", "نافذة"], ["شاشة", "شاشة"], ["حاسوب", "حاسوب"], ["موقع", "موقع"], ["أبدا", "عمرو"], ["للأسف", "للأسف"], ["تحقق", "تحقق"], ["تعلم", "تعلّم"], ["تعلّم", "تعلّم"], ["فهمت", "فهمتي"], ["عرف", "عرف"], ["فكر", "فكر"]];nodes.forEach(n=>{if(n.parentElement&&n.parentElement.closest('code,pre,#nx-posts,#nx-bar,#nx-auth'))return;let t=n.nodeValue;window.__nxDone=window.__nxDone||new WeakMap();if(window.__nxDone.get(n)===t)return;const tr=t.trim();if(D[tr]){n.nodeValue=t.replace(tr,D[tr]);window.__nxDone.set(n,n.nodeValue);return;}if(/[\u0600-\u06FF]/.test(t)){let nt=t;for(const [a,b] of W){if(a!==b){if(b.includes(a))nt=nt.split(b).join('\uE000').split(a).join(b).split('\uE000').join(b);else if(a.length<=2)nt=nt.replace(new RegExp('(?<![\\u0600-\\u06FF])'+a+'(?![\\u0600-\\u06FF])','g'),b);else nt=nt.split(a).join(b);}}if(nt!==t)n.nodeValue=nt;window.__nxDone.set(n,n.nodeValue);}});
  document.querySelectorAll('input[placeholder]').forEach(i=>{if(D[i.placeholder])i.placeholder=D[i.placeholder];});
 }
 let nxBusy=false;const nxObs=new MutationObserver(()=>{if(nxBusy||!darija)return;nxBusy=true;nxObs.disconnect();try{applyDarija();}finally{nxObs.observe(document.body,{childList:true,subtree:true});nxBusy=false;}});nxObs.observe(document.body,{childList:true,subtree:true});
@@ -3241,6 +3241,105 @@ let busy=false;
 new MutationObserver(()=>{if(busy)return;busy=true;setTimeout(()=>{try{mount();}finally{busy=false;}},300);})
  .observe(document.body,{childList:true,subtree:true});
 mount();
+})();
+</script>
+
+<script>
+(function(){
+if(document.getElementById('nx-tools-btn'))return;
+const T={
+ar:{dir:'rtl',btn:'🎯 أدوات الامتحان',title:'أدوات الامتحان والتدريب',close:'إغلاق',
+tabs:['بنك الأخطاء','ملخص صفحة واحدة','خريطة الوحدة','أصلح الكود','أكمل الناقص','قارن بين حلين','المصحح','مسار 7 أيام','خطأ اليوم','مشروع الأسبوع'],
+check:'تحقق',correct:'صحيح، أحسنت',wrong:'ليس بعد، حاول مرة أخرى',strict:'المصحح الصارم',lenient:'المصحح المتساهل',your:'اكتب حلك هنا...',grade:'صحح لي',publish:'انشر مشروعك في المنشورات'},
+darija:{dir:'rtl',btn:'🎯 أدوات الامتحان',title:'أدوات الامتحان والتدريب',close:'سد',
+tabs:['بنك الأخطاء','ملخص صفحة وحدة','خريطة الوحدة','أصلح الكود','أكمل الناقص','قارن بين حلين','المصحح','مسار 7 أيام','خطأ اليوم','مشروع السيمانة'],
+check:'تحقق',correct:'صحيح، برافو عليك',wrong:'مازال، عاود حاول',strict:'المصحح الصارم',lenient:'المصحح المتساهل',your:'كتب الحل ديالك هنا...',grade:'صحح ليا',publish:'انشر مشروعك في المنشورات'},
+fr:{dir:'ltr',btn:'🎯 Outils examen',title:"Outils d'examen et d'entraînement",close:'Fermer',
+tabs:["Banque d'erreurs",'Résumé une page','Carte du module','Corrige le code','Complète','Compare deux solutions','Correcteur','Plan 7 jours','Erreur du jour','Projet de la semaine'],
+check:'Vérifier',correct:'Correct, bravo',wrong:'Pas encore, réessaie',strict:'Correcteur strict',lenient:'Correcteur souple',your:'Écris ta solution ici...',grade:'Corriger',publish:'Publier dans les posts'},
+en:{dir:'ltr',btn:'🎯 Exam tools',title:'Exam and training tools',close:'Close',
+tabs:['Error bank','One-page summary','Unit map','Fix the code','Complete the missing','Compare two solutions','Corrector','7-day path','Error of the day','Weekly project'],
+check:'Check',correct:'Correct, well done',wrong:'Not yet, try again',strict:'Strict corrector',lenient:'Lenient corrector',your:'Write your solution here...',grade:'Grade me',publish:'Publish in posts'}};
+function lang(){if(localStorage.getItem('nexcode_darija')==='1')return 'darija';
+ const l=(document.documentElement.lang||'').toLowerCase();
+ if(l.startsWith('fr'))return 'fr';if(l.startsWith('ar'))return 'ar';if(l.startsWith('en'))return 'en';
+ const t=document.body.innerText.slice(0,800);
+ if(/Leçons|Communauté/.test(t))return 'fr';if(/Lessons|Community/.test(t))return 'en';
+ return /[\u0600-\u06FF]/.test(t)?'ar':'en';}
+const ERRORS=[
+['نسيان الفاصلة المنقوطة ;','في Java وC وPHP، كل تعليمة كتسالي بـ ; ونسيانها كيوقف البرنامج كامل.'],
+['الخلط بين = و ==','وحدة للإسناد ووحدة للمقارنة. if (x = 5) ماشي هي if (x == 5).'],
+['البدء من 1 في المصفوفات','أول عنصر رقمو 0، وآخر عنصر هو length-1.'],
+['نسيان إغلاق القوس }','كل { خاصها } ديالها، وإلا الخطأ كيبان في بلاصة أخرى.'],
+['القسمة على صفر','قبل ما تقسم، تأكد أن المقام ماشي صفر.'],
+['استعمال متغير قبل تعريفو','عرّف المتغير وعطيه قيمة أولية قبل ما تستعملو.'],
+['حلقة لا نهائية','إلا ما بدلتيش الشرط داخل الحلقة، غادي تدور للأبد.'],
+['الخلط بين النص والعدد','"5" + 3 كتعطي "53" في JavaScript، ماشي 8.']];
+const btn=document.createElement('button');btn.id='nx-tools-btn';
+btn.style.cssText='position:fixed;top:14px;inset-inline-end:14px;z-index:9998;background:#6d28d9;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:900;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)';
+document.body.appendChild(btn);
+const panel=document.createElement('div');panel.id='nx-tools';
+panel.style.cssText='display:none;position:fixed;inset:0;z-index:9999;background:rgba(5,8,25,.92);overflow:auto;padding:18px';
+document.body.appendChild(panel);
+let tab=0;
+function content(t){
+ const dayErr=ERRORS[new Date().getDate()%ERRORS.length];
+ const card=x=>`<div style="background:#141b3d;border:1px solid #2b376b;border-radius:16px;padding:16px;margin:10px 0">${x}</div>`;
+ const pre=x=>`<pre dir="ltr" style="background:#0b1026;padding:14px;border-radius:12px;overflow:auto;text-align:left">${x}</pre>`;
+ const quiz=(q,opts,ans)=>card(`<b>${q}</b>${pre(opts)}<div style="display:flex;gap:8px;flex-wrap:wrap">
+  ${['A','B','C'].map((L,i)=>`<button data-quiz="${i===ans?1:0}" style="background:#232a52;color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:800">${L}</button>`).join('')}
+  <span class="nx-quiz-msg"></span></div>`);
+ switch(tab){
+ case 0:return ERRORS.map(e=>card(`<b>⚠️ ${e[0]}</b><p style="color:#c7d2fe">${e[1]}</p>`)).join('');
+ case 1:return card(`<b>المتغيرات:</b> let / const / var — <b>الشروط:</b> if / else — <b>الحلقات:</b> for / while — <b>الدوال:</b> function — <b>المصفوفات:</b> [] والبداية من 0 — <b>الأخطاء:</b> ; و } و ==`) ;
+ case 2:return ['الأساسيات','المتغيرات والأنواع','الشروط','الحلقات','الدوال','المصفوفات','المشروع'].map((u,i)=>card(`${i+1}. <b>${u}</b> ${i<6?'⬇':''}`)).join('');
+ case 3:return quiz('شنو الخطأ هنا؟','let x = 5\nif (x = 5) { console.log("yes") }',1)+
+   card('A: ما كاين حتى خطأ<br>B: خاص == ماشي = في الشرط<br>C: خاص ; في الأخير فقط');
+ case 4:return quiz('أكمل الناقص باش تطبع من 0 حتى 4','for (let i = 0; i ___ 5; i++) {\n  console.log(i)\n}',0)+
+   card('A: &lt;<br>B: &gt;<br>C: ==');
+ case 5:return card(`<b>الحل A</b>${pre('for (let i=0;i<arr.length;i++) sum+=arr[i]')}<b>الحل B</b>${pre('arr.forEach(x=>sum+=x)')}<p style="color:#c7d2fe">A واضح للمبتدئ وكينفع إلا احتجتي الرقم i. B قصير ونقي إلا بغيتي غير العناصر.</p>`);
+ case 6:return card(`<div style="display:flex;gap:8px;margin-bottom:10px">
+   <button id="nx-strict" style="background:#dc2626;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer">${t.strict}</button>
+   <button id="nx-lenient" style="background:#059669;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer">${t.lenient}</button></div>
+   <p>التمرين: كتب دالة <b>sum(a,b)</b> كترجع مجموع جوج أعداد.</p>
+   <textarea id="nx-sol" dir="ltr" placeholder="${t.your}" style="width:100%;min-height:110px;background:#0b1026;color:#fff;border:1px solid #2b376b;border-radius:12px;padding:12px"></textarea>
+   <div id="nx-grade-out" style="margin-top:10px"></div>`);
+ case 7:return ['اليوم 1: المتغيرات والشروط','اليوم 2: الحلقات','اليوم 3: الدوال','اليوم 4: المصفوفات','اليوم 5: بنك الأخطاء كامل','اليوم 6: امتحان تجريبي بالمصحح الصارم','اليوم 7: مراجعة خفيفة وملخص صفحة وحدة'].map(d=>card(`<b>${d}</b>`)).join('');
+ case 8:return card(`<b>⚠️ ${dayErr[0]}</b><p style="color:#c7d2fe">${dayErr[1]}</p>`);
+ case 9:return card(`<b>مشروع هاد السيمانة:</b> صاوب آلة حاسبة صغيرة كتجمع وتطرح وتضرب وتقسم، وحط الحل ديالك في المنشورات باش يتصحح ليك.
+   <br><br><button id="nx-weekly-post" style="background:#6d28d9;color:#fff;border:0;border-radius:10px;padding:11px 18px;font-weight:800;cursor:pointer">${t.publish}</button>`);
+ }
+}
+function render(){
+ const t=T[lang()];btn.textContent=t.btn;
+ panel.dir=t.dir;
+ panel.innerHTML=`<div style="max-width:920px;margin:auto;background:#0b1026;color:#eef2ff;border:1px solid #2b376b;border-radius:20px;padding:20px;font-family:system-ui">
+ <div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">${t.title}</h2>
+ <button id="nx-tools-close" style="background:#232a52;color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:800">${t.close}</button></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin:16px 0">
+ ${t.tabs.map((x,i)=>`<button data-tab="${i}" style="background:${i===tab?'#6d28d9':'#232a52'};color:#fff;border:0;border-radius:999px;padding:9px 14px;cursor:pointer;font-weight:800">${x}</button>`).join('')}
+ </div><div>${content(t)}</div></div>`;
+ panel.querySelector('#nx-tools-close').onclick=()=>panel.style.display='none';
+ panel.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=+b.dataset.tab;render();});
+ panel.querySelectorAll('[data-quiz]').forEach(b=>b.onclick=()=>{
+  b.parentElement.querySelector('.nx-quiz-msg').textContent=b.dataset.quiz==='1'?'✅ '+t.correct:'❌ '+t.wrong;});
+ const grade=strict=>{
+  const v=(document.getElementById('nx-sol')||{}).value||'';
+  const checks=[['function',/function|=>/],['sum',/sum/],['return',/return/],['a+b',/a\s*\+\s*b/]];
+  const ok=checks.filter(c=>c[1].test(v));
+  const score=strict?Math.round(ok.length/checks.length*20):Math.min(20,Math.round(ok.length/checks.length*20)+ (ok.length?2:0));
+  document.getElementById('nx-grade-out').innerHTML=
+   `<b>${score}/20</b> — ${checks.map(c=>(c[1].test(v)?'✅':'❌')+' '+c[0]).join(' · ')}`;};
+ const bs=document.getElementById('nx-strict'),bl=document.getElementById('nx-lenient');
+ if(bs)bs.onclick=()=>grade(true);if(bl)bl.onclick=()=>grade(false);
+ const wp=document.getElementById('nx-weekly-post');
+ if(wp)wp.onclick=()=>{panel.style.display='none';
+  const c=document.getElementById('nx-open-community')||[...document.querySelectorAll('button')].find(x=>/المجتمع|Community|Communauté/.test(x.textContent));
+  if(c)c.click();};
+}
+btn.onclick=()=>{panel.style.display='block';render();};
+setInterval(()=>{const t=T[lang()];if(btn.textContent!==t.btn)btn.textContent=t.btn;},800);
+render();panel.style.display='none';
 })();
 </script>
 </body>
